@@ -1,6 +1,6 @@
 # Suivi des demandes / Request management
 
-[← Portfolio](../../README.md) · [▶ Voir la vidéo / Watch the video](https://www.youtube.com/watch?v=_jR8T9s2VUE) · [📚 Documentation complète / Complete documentation](./docs/README.md)
+[← Portfolio](../../README.md) · [▶ Voir la vidéo / Watch the video](https://jeffersonkuku.github.io/#powerapps) · [📚 Documentation complète / Complete documentation](./docs/README.md)
 
 > 🇫🇷 **Une application métier pour éviter qu’une demande se perde entre les e-mails, les documents, les relances et plusieurs équipes.**  
 > *🇬🇧 A business application designed to prevent requests from getting lost between e-mails, documents, follow-ups and multiple teams.*
