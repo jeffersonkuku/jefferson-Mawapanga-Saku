@@ -1,9 +1,11 @@
-# Ticketing & Request Management
+# Suivi des demandes / Request management
 
-[← Portfolio](../../README.md) · [📚 Documentation complète / Complete documentation](./docs/README.md)
+[← Portfolio](../../README.md) · [▶ Voir la vidéo avec la voix / Watch the video](https://jeffersonkuku.github.io/#projets) · [📚 Documentation complète / Complete documentation](./docs/README.md)
 
 > 🇫🇷 **Une application métier pour éviter qu’une demande se perde entre les e-mails, les documents, les relances et plusieurs équipes.**  
 > *🇬🇧 A business application designed to prevent requests from getting lost between e-mails, documents, follow-ups and multiple teams.*
+
+<img src="./assets/apercu.gif" alt="L’application en mouvement" width="100%">
 
 ## ⚡ Comprendre en 30 secondes / Understand in 30 seconds
 

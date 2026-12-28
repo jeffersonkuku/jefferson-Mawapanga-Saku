@@ -19,3 +19,8 @@ Les packages Power Apps d'entreprise, exports Power Automate de production, URLs
 Les captures et démonstrations publiques utilisent des informations synthétiques ou anonymisées.
 
 Ce dépôt n'est pas un livrable officiel d'un employeur ou client actuel ou passé.
+
+## Droits / Rights
+
+© 2026 Jefferson Mawapanga Saku. Tous droits réservés. Aucune copie ni réutilisation sans accord écrit.  
+*All rights reserved. No copying or reuse without written permission.*

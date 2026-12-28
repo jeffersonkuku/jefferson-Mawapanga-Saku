@@ -8,8 +8,8 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="./power-platform-ticketing-system/"><img src="https://img.youtube.com/vi/_jR8T9s2VUE/maxresdefault.jpg" width="100%"></a>
-<br><strong>Ticketing & Request Management</strong>
+<a href="./power-platform-ticketing-system/"><img src="./power-platform-ticketing-system/assets/affiche.webp" width="100%"></a>
+<br><strong>Suivi des demandes / Request management</strong>
 <br>🇫🇷 Centraliser demandes, affectations, documents, e-mails et historique.
 <br><em>🇬🇧 Centralise requests, assignments, documents, e-mails and history.</em>
 <br><br><code>Demande → équipe → traitement → clôture</code>
@@ -17,8 +17,8 @@
 </td>
 
 <td width="50%" valign="top">
-<a href="./building-operations-hub/"><img src="https://img.youtube.com/vi/Y15BCn_i-fo/maxresdefault.jpg" width="100%"></a>
-<br><strong>Building Operations Hub</strong>
+<a href="./building-operations-hub/"><img src="./building-operations-hub/assets/affiche.webp" width="100%"></a>
+<br><strong>Guide pour les techniciens / Building Operations Hub</strong>
 <br>🇫🇷 Guider les techniciens jusqu’à la bonne procédure équipement.
 <br><em>🇬🇧 Guide technicians to the right equipment procedure.</em>
 <br><br><code>Site → bâtiment → équipement → action</code>
