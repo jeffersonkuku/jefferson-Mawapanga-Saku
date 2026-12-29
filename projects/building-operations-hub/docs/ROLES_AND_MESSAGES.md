@@ -1,5 +1,7 @@
 # Rôles & messages applicatifs / Roles & Application Messages
 
+🇫🇷 Français · [🇬🇧 English](./ROLES_AND_MESSAGES.en.md)
+
 [← Documentation](./README.md)
 
 > 🇫🇷 Cette page documente la conception cible des rôles et des messages visibles dans l’application.  

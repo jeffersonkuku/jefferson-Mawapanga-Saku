@@ -1,5 +1,7 @@
 # Parcours utilisateurs / User Journeys
 
+🇫🇷 Français · [🇬🇧 English](./USER_JOURNEY.en.md)
+
 [← Projet / Project](../README.md) · [📚 Index](./README.md) · [Délégation / Delegation](./DELEGATION_SYSTEM.md)
 
 ## 👤 Demandeur / Requester

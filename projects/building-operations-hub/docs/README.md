@@ -1,5 +1,7 @@
 # Documentation complète — Building Operations Hub / Complete Documentation
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Projet / Project](../README.md)
 
 > 🇫🇷 Cette documentation décrit **l’application cible complète**. Certaines automatisations sont présentées comme **architecture cible simulée**, car elles n’ont pas été livrées dans le package public.  

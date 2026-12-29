@@ -1,5 +1,7 @@
 # Architecture cible — Building Operations Hub / Target Architecture
 
+🇫🇷 Français · [🇬🇧 English](./ARCHITECTURE.en.md)
+
 [← Projet](../README.md) · [Documentation](./README.md)
 
 > 🇫🇷 L’architecture cible est volontairement **centrée sur l’application**, avec très peu d’automatisation.  

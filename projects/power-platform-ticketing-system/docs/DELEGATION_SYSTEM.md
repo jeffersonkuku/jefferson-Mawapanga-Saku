@@ -1,5 +1,7 @@
 # Système d’absence & délégation / Absence & Delegation System
 
+🇫🇷 Français · [🇬🇧 English](./DELEGATION_SYSTEM.en.md)
+
 [← Projet Ticketing](../README.md) · [Architecture](./ARCHITECTURE.md) · [Sécurité](./SECURITY_GOVERNANCE.md) · [Catalogue des flows](./FLOW_CATALOG.md)
 
 > 🇫🇷 Cette page documente le fonctionnement complet du système de délégation temporaire : création, période, contexte, activation, utilisation, expiration, audit et cas d’erreur.  

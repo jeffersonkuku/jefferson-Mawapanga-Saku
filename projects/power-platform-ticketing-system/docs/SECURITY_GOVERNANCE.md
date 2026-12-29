@@ -1,5 +1,7 @@
 # Sécurité & gouvernance / Security & Governance
 
+🇫🇷 Français · [🇬🇧 English](./SECURITY_GOVERNANCE.en.md)
+
 [← Projet / Project](../README.md) · [📚 Index](./README.md) · [Délégation / Delegation](./DELEGATION_SYSTEM.md)
 
 ## 🛡️ Principe principal / Main principle

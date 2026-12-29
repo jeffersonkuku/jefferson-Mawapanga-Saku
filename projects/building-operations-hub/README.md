@@ -1,5 +1,7 @@
 # Guide pour les techniciens / Building Operations Hub
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Portfolio](../../README.md) · [▶ Voir la vidéo / Watch the video](https://jeffersonkuku.github.io/#hub) · [📚 Documentation complète / Complete documentation](./docs/README.md)
 
 > 🇫🇷 **Une application terrain qui guide un technicien depuis le site jusqu’à la bonne procédure, au bon contact ou au bon retour d’expérience.**  

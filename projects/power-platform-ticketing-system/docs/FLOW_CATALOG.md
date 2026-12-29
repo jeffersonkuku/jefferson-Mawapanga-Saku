@@ -1,5 +1,7 @@
 # Catalogue complet des automatisations / Full Automation Catalogue
 
+🇫🇷 Français · [🇬🇧 English](./FLOW_CATALOG.en.md)
+
 [← Projet / Project](../README.md) · [📚 Index](./README.md) · [Architecture](./ARCHITECTURE.md) · [Parcours utilisateur / User journey](./USER_JOURNEY.md) · [Délégation / Delegation](./DELEGATION_SYSTEM.md)
 
 > 🇫🇷 Cette page décrit les **27 flows Power Automate** du projet, leur rôle, leur ordre logique, leurs dépendances fonctionnelles et ce qui se passe si l’un d’eux ne fonctionne plus.  

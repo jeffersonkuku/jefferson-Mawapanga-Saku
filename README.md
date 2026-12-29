@@ -1,5 +1,7 @@
 # Jefferson Mawapanga Saku — Power Platform Portfolio
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [🎬 Les vidéos / Videos](https://jeffersonkuku.github.io) · [👤 Profil / Profile](https://github.com/jeffersonkuku) · [📊 Power BI](https://github.com/jeffersonkuku/powerbi-portfolio-projects) · [💼 LinkedIn](https://www.linkedin.com/in/jefferson-mawapanga-saku-604b72191/) · [🤝 Malt](https://www.malt.com/profile/jeffersonmawapanga)
 
 > 🇫🇷 **Je construis des applications métiers et des automatisations qui remplacent les e-mails dispersés, les relances manuelles et les processus difficiles à suivre.**  

@@ -1,5 +1,7 @@
 # Architecture — Ticketing
 
+🇫🇷 Français · [🇬🇧 English](./ARCHITECTURE.en.md)
+
 [← Projet / Project](../README.md) · [📚 Index](./README.md) · [Délégation / Delegation](./DELEGATION_SYSTEM.md) · [Flows](./FLOW_CATALOG.md)
 
 ## 🧩 Vue simple / Simple view

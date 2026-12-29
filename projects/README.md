@@ -1,5 +1,7 @@
 # Projets / Projects
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Portfolio principal / Main portfolio](../README.md)
 
 🇫🇷 Cette page donne un accès rapide aux deux applications Power Platform présentées dans ce portfolio.  

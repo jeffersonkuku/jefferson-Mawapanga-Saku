@@ -1,5 +1,7 @@
 # Catalogue complet de l’application / Full Application Catalogue
 
+🇫🇷 Français · [🇬🇧 English](./APPLICATION_CATALOG.en.md)
+
 [← Projet](../README.md) · [Documentation](./README.md)
 
 > 🇫🇷 Cette page décrit **comment l’application Building Operations Hub devait fonctionner comme produit complet**, principalement côté Power Apps.  

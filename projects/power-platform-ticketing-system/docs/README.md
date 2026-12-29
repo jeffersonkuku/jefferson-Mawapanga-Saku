@@ -1,5 +1,7 @@
 # Documentation complète — Ticketing / Complete Ticketing Documentation
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Projet / Project](../README.md)
 
 | Document | Contenu / Content |

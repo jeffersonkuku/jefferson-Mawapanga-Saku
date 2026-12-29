@@ -1,5 +1,7 @@
 # Sécurité & validation — Building Operations Hub / Security & Approval
 
+🇫🇷 Français · [🇬🇧 English](./SECURITY_AND_APPROVALS.en.md)
+
 [← Documentation](./README.md)
 
 > 🇫🇷 Cette page décrit la **conception cible**.  

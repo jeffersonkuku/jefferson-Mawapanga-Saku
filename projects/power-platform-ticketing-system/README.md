@@ -1,5 +1,7 @@
 # Suivi des demandes / Request management
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Portfolio](../../README.md) · [▶ Voir la vidéo / Watch the video](https://jeffersonkuku.github.io/#ticket) · [📚 Documentation complète / Complete documentation](./docs/README.md)
 
 > 🇫🇷 **Une application métier pour éviter qu’une demande se perde entre les e-mails, les documents, les relances et plusieurs équipes.**  

@@ -1,5 +1,7 @@
 # Modèle de données cible / Target Data Model
 
+🇫🇷 Français · [🇬🇧 English](./DATA_MODEL.en.md)
+
 [← Documentation](./README.md)
 
 > 🇫🇷 Cette page est une **simulation de conception cible** du stockage nécessaire à l’application.  

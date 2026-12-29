@@ -1,5 +1,7 @@
 # Parcours utilisateurs — Building Operations Hub / User Journeys
 
+🇫🇷 Français · [🇬🇧 English](./USER_JOURNEY.en.md)
+
 [← Documentation](./README.md)
 
 ## Technicien / Technician
